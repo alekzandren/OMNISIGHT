@@ -45,7 +45,7 @@ An advanced, comprehensive Python-based investigation tool designed for OSINT (O
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/osint-investigator.git
+git clone https://github.com/alekzandren/osint-investigator.git
 cd osint-investigator
 ```
 
